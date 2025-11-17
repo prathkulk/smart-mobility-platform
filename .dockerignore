@@ -1,0 +1,34 @@
+# Maven
+.mvn/
+mvnw
+mvnw.cmd
+
+# IDE
+.idea/
+*.iml
+.vscode/
+.settings/
+.classpath
+.project
+
+# Git
+.git/
+.gitignore
+
+# Documentation
+README.md
+DOCKER_GUIDE.md
+*.md
+
+# Build artifacts (except target/*.jar which we need)
+target/classes/
+target/test-classes/
+target/maven-status/
+target/maven-archiver/
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
